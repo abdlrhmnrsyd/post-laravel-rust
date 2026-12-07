@@ -1,0 +1,11 @@
+pub mod auth;
+pub mod categories;
+pub mod dashboard;
+pub mod inventory;
+pub mod pos;
+pub mod products;
+pub mod receipts;
+pub mod reports;
+pub mod transactions;
+pub mod users;
+pub mod welcome;
