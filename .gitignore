@@ -15,3 +15,9 @@
 # Local environment
 .env
 /.cargo/config.local.toml
+# Rust build artifacts
+/target/
+/target-baseline/
+
+# Debug symbols
+*.pdb
